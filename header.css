@@ -1,0 +1,14 @@
+header {
+  & div {
+    /* border: 1px solid red; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 50px;
+    gap: 11px;
+    & p {
+      font: var(--display-sm);
+      color: white;
+    }
+  }
+}

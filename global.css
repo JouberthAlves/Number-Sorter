@@ -1,0 +1,88 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  /* CORES */
+
+  --content-primary: white;
+  --content-secondary: #c7c9cc;
+  --content-tertiary: #d9d9d9;
+  --content-brand: #c58de7;
+  --color-inverse: #030203;
+
+  /* BG COLORS */
+
+  --bg-primary: #020202;
+  --bg-secondary: #111012;
+  --bg-tertiary: #24222e;
+  --bg-brand: #c58de7;
+  --bg-gray: #3d3d3d;
+
+  /* ACCENT */
+  --accent-pink: #d586e0;
+  --accent-blue: #91a1fa;
+  --accent-green: #77c0af;
+  --accent-lime: #d1dc97;
+  --accent-red: #e9a9b3;
+
+  /* FONTS */
+
+  --ff-sora: "Sora", sans-serif;
+  --ff-robotoMono: "Roboto Mono", sans-serif;
+  --ff-robotoFlex: "Roboto Flex", sans-serif;
+
+  /* SORA */
+  --display-lg: 800 4.5rem/130% var(--ff-sora);
+  --display-md: 800 2.5rem/130% var(--ff-sora);
+  --display-sm: 700 2rem/130% var(--ff-sora);
+
+  /* ROBOTO MONO */
+  --overline: 700 1rem/150% var(--ff-robotoMono);
+
+  /* ROBOTO FLEX */
+
+  --p-lg: 1rem/150% var(--ff-robotoFlex);
+  --p-md: 0.875rem/150% var(--ff-robotoFlex);
+  --p-sm: 0.75rem/150% var(--ff-robotoFlex);
+  --label-md: 700 1.25rem/150% var(--ff-robotoFlex);
+  --label-sm: 700 1rem/150% var(--ff-robotoFlex);
+
+  /* GRADIENTS */
+
+  --gradient-content: linear-gradient(0deg, #c7c9cc 0%, #3d3d3d 100%);
+}
+
+body {
+  background:
+  url(assets/Linha.png);
+  background-color: var(--bg-secondary);
+}
+
+body {
+  position: relative;
+  background: url(assets/Linha.png);
+  background-color: var(--bg-secondary);
+}
+
+
+body::before {
+  content: "";
+  position: fixed; 
+  inset: 0;
+
+  background: linear-gradient(rgba(2,2,2,1) 0%, rgba(2,2,2,0) 100%);
+
+  pointer-events: none; 
+  z-index: -1;
+}
+
+main {
+  display: flex;
+  /* justify-content: center; */
+  align-items: center;
+  flex-direction: column;
+  /* width: fit-content; */
+}
