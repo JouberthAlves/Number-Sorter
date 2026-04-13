@@ -25,13 +25,59 @@
   & h2 {
     font: var(--label-md);
     margin-left: 20px;
-    
   }
 
   & p {
     /* width: 320px; */
     font: var(--p-md);
     margin-left: 20px;
-
   }
+}
+
+.selectionNumbers {
+  /* border: 1px solid red; */
+  display: flex;
+  margin-left: 20px;
+  margin-top: 40px;
+
+  .input-wrapper {
+    /* display: flex; */
+    margin-right: 12px;
+    text-align: center;
+
+    & label {
+      font: var(--label-sm);
+      color: #c7c9cc;
+    }
+
+    & input {
+      width: 80px;
+      height: 49px;
+      font: var(--display-sm);
+      background-color: var(--bg-secondary);
+      display: flex;
+      padding: 4px 8px;
+      border-radius: 10px;
+      margin-top: 10px;
+      text-align: center;
+    }
+  }
+}
+
+label:hover {
+  /* transition: 0.2s; */
+  background: -webkit-linear-gradient(#d586e0 0%, #91a1fa 98.93%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+input:hover {
+  outline: none;
+  border: 1px solid transparent; /* Espaço para a borda */
+  border-radius: 0.8rem; /* Agora vai funcionar! */
+  
+  /* Criamos o gradiente no fundo, mas apenas na área da borda */
+  background-image: linear-gradient(#111, #111), var(--gradient-border);
+  background-origin: border-box;
+  background-clip: padding-box, border-box;
 }

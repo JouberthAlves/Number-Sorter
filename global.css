@@ -53,12 +53,8 @@
   /* GRADIENTS */
 
   --gradient-content: linear-gradient(0deg, #c7c9cc 0%, #3d3d3d 100%);
-}
-
-body {
-  background:
-  url(assets/Linha.png);
-  background-color: var(--bg-secondary);
+  --gradient-bg: linear-gradient(#D586E0 0%, #91A1FA 98.93%);
+  --gradient-border: linear-gradient(90deg, #77C0AF 0%, #D1DC97 14.84%, #E9A9B3 32.15%, #D586E0 65.79%, #91A1FA 84.58%)
 }
 
 body {
@@ -67,15 +63,14 @@ body {
   background-color: var(--bg-secondary);
 }
 
-
 body::before {
   content: "";
-  position: fixed; 
+  position: fixed;
   inset: 0;
 
-  background: linear-gradient(rgba(2,2,2,1) 0%, rgba(2,2,2,0) 100%);
+  background: linear-gradient(rgba(2, 2, 2, 1) 0%, rgba(2, 2, 2, 0) 100%);
 
-  pointer-events: none; 
+  pointer-events: none;
   z-index: -1;
 }
 
@@ -85,4 +80,48 @@ main {
   align-items: center;
   flex-direction: column;
   /* width: fit-content; */
+}
+
+input {
+  /* Remove a aparência nativa do sistema operacional */
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+
+  /* Remove bordas, fundos e arredondamentos padrão */
+  border: none;
+  background: transparent;
+  border-radius: 0;
+  margin: 0;
+  padding: 0;
+
+  /* Garante que a fonte seja herdada do elemento pai */
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+
+  /* Remove o outline (aquela borda de destaque) ao focar */
+  /* CUIDADO: Para acessibilidade, é importante criar um estilo de focus personalizado depois! */
+  outline: none;
+
+  /* Remove sombras internas comuns no iOS */
+  box-shadow: none;
+
+  /* Define o box-sizing para que padding não aumente o tamanho final do campo */
+  box-sizing: border-box;
+}
+
+/* Ajuste específico para remover o "X" de limpar campos no Internet Explorer/Edge */
+input::-ms-clear,
+input::-ms-reveal {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+/* Ajuste para remover as setinhas de inputs do tipo número (opcional) */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
 }
