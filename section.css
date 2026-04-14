@@ -8,6 +8,7 @@
     width: fit-content;
     background: -webkit-linear-gradient(75deg, #c7c9cc 0%, #3d3d3d 100%);
     -webkit-background-clip: text;
+    background-clip: text;
     -webkit-text-fill-color: transparent;
   }
 
@@ -74,9 +75,9 @@ label:hover {
 input:hover {
   /* transition: 0.1s; */
   /* outline: none; */
-  border: .5px solid transparent; /* Espaço para a borda */
+  border: 0.5px solid transparent; /* Espaço para a borda */
   border-radius: 0.8rem; /* Agora vai funcionar! */
-  
+
   /* Criamos o gradiente no fundo, mas apenas na área da borda */
   background-image: linear-gradient(45deg, #111, #111), var(--gradient-border);
   background-origin: border-box;
@@ -85,7 +86,7 @@ input:hover {
 
 input:focus {
   /* transition: 0.2s; */
-   border: 1px solid transparent; /* Espaço para a borda */
+  border: 1px solid transparent; /* Espaço para a borda */
 
   background-image: linear-gradient(45deg, #111, #111), var(--gradient-border);
   background-origin: border-box;

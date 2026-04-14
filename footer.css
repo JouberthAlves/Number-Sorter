@@ -1,0 +1,30 @@
+.description {
+
+  display: flex;
+  gap: 8px;
+  width: 319px;
+
+  img {
+    /* align-items: flex-start; */
+    height: fit-content;
+    /* vertical-align: top; */
+  }
+
+
+  h3 {
+    font: var(--p-md);
+    color: var(--content-brand);
+  }
+
+  p {
+    font: var(--p-sm);
+    color: white;
+  }
+}
+
+.footer {
+  margin-top: 50px;
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
