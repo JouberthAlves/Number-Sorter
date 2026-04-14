@@ -15,18 +15,17 @@ header {
 
 @media (width >= 60em) {
   header {
-  & div {
-    /* border: 1px solid red; */
-    display: flex;
-    align-items: center;
-    justify-content: flex-start;
-    margin-left: 100px;
-    margin-top: 50px;
-    gap: 11px;
-    & p {
-      font: var(--display-sm);
-      color: white;
-    }
+    display: grid;
+    /* Usa a mesma estrutura de colunas do main */
+    grid-template-columns: 1fr 1fr; 
+    column-gap: 108px;
+    padding: 0; /* Remove paddings que possam deslocar o conteúdo */
   }
-}
+
+  header div {
+    grid-column: 1; /* Força o logo/texto a ficar na primeira coluna (igual ao hero) */
+    justify-content: flex-start; /* Alinha o conteúdo da div à direita da coluna 1 */
+    margin-left: 20px; /* Remove aquele margin-left de 400px */
+    margin-top: 50px;
+  }
 }

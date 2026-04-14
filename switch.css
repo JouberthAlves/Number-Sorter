@@ -96,7 +96,3 @@ p.switch-label {
   background-origin: border-box;
   background-clip: padding-box, border-box;
 }
-
-.sortBtn.slider:focus {
-  transform: scale(5);
-}
