@@ -1,0 +1,40 @@
+.textResult {
+  margin-top: 80px;
+  display: flex;
+  flex-direction: column;
+  h2 {
+    font: 700 1.5rem/150% var(--ff-robotoFlex);
+    color: white;
+    margin-left: 20px;
+  }
+  
+  p {
+    font: var(--overline);
+    color: var(--content-secondary);
+    margin-left: 20px;
+  }
+
+  .result {
+    width: 75px;
+    height: 75px;
+    background-color: var(--content-brand);
+    border-radius: 20px;
+    /* margin-top: 40px; */
+    color: black;
+    text-align: center;
+    font: 700 48px/150% var(--ff-robotoMono);
+    /* padding-block: px; */
+  }
+}
+
+.results {
+  height: fit-content;
+  width: 265px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 40px;
+  margin-bottom: 40px;
+  /* margin-left: 20px; */
+}
