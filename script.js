@@ -15,6 +15,8 @@ const resetBtn = document.getElementById("btnReset")
 const resultContainer = document.querySelector(".results")
 // const resultContainers = document.querySelector(".results")
 
+const count = document.getElementById("count")
+
 
 
 form.addEventListener("submit", (e) => {
@@ -45,7 +47,17 @@ form.addEventListener("submit", (e) => {
 
       numberElement.classList.add("result")
       numberElement.classList.add("number-pop")
-      numberElement.style.animationDelay = `${index * 1}s`
+
+      const startTime = index * 1.2
+      const rotateTime = startTime + 0.4
+
+      numberElement.style.animationDelay = `${startTime}s, ${rotateTime}s`
+
+      setTimeout(() => {
+        count.textContent = index + 1
+      }, startTime * 950)
+
+
       numberElement.textContent = num
       resultContainer.appendChild(numberElement)
     })
@@ -83,30 +95,30 @@ function sortNumber(qnt, min, max, repeat) {
 }
 
 inputs.forEach(input => {
-
-  input.style.fontSize = initialFontSize + 'px';
-
-
-
   input.addEventListener('input', () => {
-    const regex = /\D+/g
-    input.value = input.value.replace(regex, "")
-    console.log(inputs.value)
+    // 1. Limpa letras (o que você já faz)
+    input.value = input.value.replace(/\D+/g, "");
 
-    let fontSize = initialFontSize;
-
-    this.style.fontSize = fontSize + 'px';
-
-
-
-    while (this.scrollWidth > this.clientWidth && fontSize > 12) {
-
-      fontSize--;
-
-      this.style.fontSize = fontSize + 'px';
-
+    // 2. Aplica limites diferentes baseados no ID do input
+    if (input.id === "quantityNumbers") {
+      // Limite para QUANTIDADE: Máximo 10
+      if (Number(input.value) > 10) {
+        input.value = "10";
+      }
+    } else {
+      // Limite para os outros (DE/ATÉ): Máximo 999
+      if (Number(input.value) > 999) {
+        input.value = "999";
+      }
     }
 
-  });
+    // 3. Sua lógica de diminuir a fonte (usando 'input' em vez de 'this')
+    let fontSize = initialFontSize;
+    input.style.fontSize = fontSize + 'px';
 
+    while (input.scrollWidth > input.clientWidth && fontSize > 12) {
+      fontSize--;
+      input.style.fontSize = fontSize + 'px';
+    }
+  });
 });
