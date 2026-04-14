@@ -120,20 +120,12 @@ input:focus {
 @media (width >= 60em) {
   main {
     display: grid;
-    /* width: fit-content; */
-    /* Criamos duas colunas: a 1ª flexível (1fr) e a 2ª com tamanho fixo */
-    /* grid-template-columns: 1fr 350px;  */
-    
-    /* Definimos o mapa do layout: 
-       A esquerda tem Hero (cima) e Footer (baixo). 
-       A direita tem o Sort ocupando as duas linhas. */
     grid-template-areas: 
-      "hero   sort results"
-      "footer sort results"; 
+      "hero   sort "
+      "footer sort"; 
       
     column-gap: 108px; 
-    /* row-gap: 20px;  */
-    /* align-items: start; */
+
   }
 
   .selectionNumbers {
@@ -167,5 +159,9 @@ input:focus {
     margin-left: auto;
     padding-right: 190px;
     padding-left: 20px;
+  }
+
+  .results {
+    width: 610px;
   }
 }

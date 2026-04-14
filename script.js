@@ -21,18 +21,41 @@ const count = document.getElementById("count")
 
 form.addEventListener("submit", (e) => {
   e.preventDefault();
-  
-  
-  
+
+
+  const qnt = Number(quantityNumbers.value)
+  const min = Number(initialNumber.value)
+  const max = Number(finishNumber.value)
+
+
   const repeat = document.querySelector(".checkbox").checked;
-  
-  const qnt = quantityNumbers.value
-  const min = initialNumber.value
-  const max = finishNumber.value
-  
+  const intervalo = max - min + 1
+
+  if (repeat && qnt > intervalo) {
+    quantityNumbers.style.border = "2px solid #ff4d4d"
+
+    setTimeout(() => {
+      quantityNumbers.style.border = ""
+    }, 3000);
+  }
+
+  if (min >= max) {
+    initialNumber.style.border = "2px solid #ff4d4d"
+    finishNumber.style.border = "2px solid #ff4d4d"
+
+    // Remove o erro após 3 segundos
+    setTimeout(() => {
+      initialNumber.style.border = ""
+      finishNumber.style.border = ""
+    }, 3000);
+
+    return
+  }
+
+
   const sortNumbers = sortNumber(Number(qnt), Number(min), Number(max), repeat)
   // console.log(sortNumbers)
-  
+
   sort.classList.add("fade-out")
   setTimeout(() => {
     // resultContainer.innerHTML = ""
@@ -68,7 +91,7 @@ form.addEventListener("submit", (e) => {
 
 
 
-  form.reset()
+  // form.reset()
 });
 
 
@@ -121,4 +144,23 @@ inputs.forEach(input => {
       input.style.fontSize = fontSize + 'px';
     }
   });
+});
+resetBtn.addEventListener("click", () => {
+  // 1. Alterna a visibilidade
+  sort.classList.remove("hidden", "fade-out");
+  sort.classList.add("fade-in");
+
+  result.classList.add("hidden");
+  result.classList.remove("fade-in");
+
+  // 2. LIMPA os números sorteados anteriormente do container
+  resultContainer.innerHTML = "";
+
+  // 3. Reseta o contador de sorteios para 0
+  count.textContent = "0";
+
+  // 4. Garante que o scroll e o foco voltem ao normal
+  window.scrollTo(0, 0);
+
+  form.reset()
 });
