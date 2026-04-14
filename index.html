@@ -39,24 +39,43 @@
             <div class="input-wrapper">
               <label for="quantityNumbers">NÚMEROS</label>
               <div class="gradient">
-                <input id="quantityNumbers" class="adapt" type="text">
+                <input id="quantityNumbers" class="adapt" type="text" placeholder="1">
               </div>
             </div>
             <div class="input-wrapper">
               <label for="initialNumber">DE</label>
               <div class="gradient">
-                <input id="initialNumber" class="adapt" type="text">
+                <input id="initialNumber" class="adapt" type="text" placeholder="1">
               </div>
             </div>
             <div class="input-wrapper">
               <label for="finishNumber">ATÉ</label>
               <div class="gradient">
-                <input id="finishNumber" class="adapt" type="text">
+                <input id="finishNumber" class="adapt" type="text" placeholder="100">
               </div>
             </div>
           </div>
+          <div class="switch-wrapper">
+            <label class="switch">
+              <input type="checkbox" class="checkbox" checked>
+              <!-- <p>Não repetir número</p> -->
+              <span class="slider"></span>
+              <!-- Não repetir número -->
+            </label>
+            <p class="switch-label">Não repetir número</p>
+          </div>
+
+          <button id="submit" class="sortBtn">SORTEAR <img src="assets/ICON-2.svg" alt=""></button>
         </form>
       </section>
+
+      <!-- <section class="footer">
+        <div class="description1">
+          <img src="assets/footer.svg" alt="">
+          <h3>Como funciona o sorteador de números?</h3>
+          <p>O sorteador utiliza um algoritmo de geração aleatória para criar números dentro do intervalo especificado pelo usuário.</p>
+        </div>
+      </section> -->
     </main>
     <script src="script.js"></script>
   </body>

@@ -83,10 +83,6 @@ main {
 }
 
 input {
-  /* Remove a aparência nativa do sistema operacional */
-  -webkit-appearance: none;
-  -moz-appearance: none;
-  appearance: none;
 
   /* Remove bordas, fundos e arredondamentos padrão */
   border: none;
@@ -109,19 +105,4 @@ input {
 
   /* Define o box-sizing para que padding não aumente o tamanho final do campo */
   box-sizing: border-box;
-}
-
-/* Ajuste específico para remover o "X" de limpar campos no Internet Explorer/Edge */
-input::-ms-clear,
-input::-ms-reveal {
-  display: none;
-  width: 0;
-  height: 0;
-}
-
-/* Ajuste para remover as setinhas de inputs do tipo número (opcional) */
-input[type="number"]::-webkit-inner-spin-button,
-input[type="number"]::-webkit-outer-spin-button {
-  -webkit-appearance: none;
-  margin: 0;
 }
