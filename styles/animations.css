@@ -1,0 +1,55 @@
+
+.fade-out {
+  opacity: 0;
+  transition: opacity 0.5s ease;
+  pointer-events: none; 
+}
+
+
+.fade-in {
+  display: block !important; 
+  animation: fadeIn 0.5s ease forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+.hidden {
+  display: none !important;
+}
+
+
+
+@keyframes rotate {
+  0% {
+    opacity: 0;
+    transform: scale(0.5); 
+    rotate: 0deg;
+  }
+
+  70% {
+    rotate: 370deg;
+  }
+
+  100% {
+    opacity: 1;
+    transform: scale(1);
+    rotate: 360deg;
+  }
+}
+
+
+.number-pop {
+  opacity: 0;
+  animation: rotate 1s ease forwards;
+  animation-fill-mode: forwards;
+}

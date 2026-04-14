@@ -9,19 +9,53 @@ const finishNumber = document.getElementById("finishNumber")
 const sortBtn = document.getElementById("btn")
 const form = document.getElementById("submit")
 
+const sort = document.querySelector(".sort")
+const result = document.querySelector(".textResult")
+const resetBtn = document.getElementById("btnReset")
+const resultContainer = document.querySelector(".results")
+// const resultContainers = document.querySelector(".results")
+
+
+
 form.addEventListener("submit", (e) => {
   e.preventDefault();
-
-
-
+  
+  
+  
   const repeat = document.querySelector(".checkbox").checked;
-
+  
   const qnt = quantityNumbers.value
   const min = initialNumber.value
   const max = finishNumber.value
-
+  
   const sortNumbers = sortNumber(Number(qnt), Number(min), Number(max), repeat)
-  console.log(sortNumbers)
+  // console.log(sortNumbers)
+  
+  sort.classList.add("fade-out")
+  setTimeout(() => {
+    // resultContainer.innerHTML = ""
+    sort.classList.add("hidden")
+    result.classList.remove("hidden")
+    result.classList.add("fade-in")
+
+
+    sortNumbers.forEach((num, index) => {
+      const numberElement = document.createElement("div")
+
+
+      numberElement.classList.add("result")
+      numberElement.classList.add("number-pop")
+      numberElement.style.animationDelay = `${index * 1}s`
+      numberElement.textContent = num
+      resultContainer.appendChild(numberElement)
+    })
+
+
+  }, 500);
+
+
+
+
   form.reset()
 });
 
@@ -40,9 +74,9 @@ function sortNumber(qnt, min, max, repeat) {
     }
   } else {
     for (i = 0; i < qnt; i++) {
-    const numeroSorteado = Math.floor(Math.random() * (max - min + 1)) + min
-    resultado.push(numeroSorteado)
-  }
+      const numeroSorteado = Math.floor(Math.random() * (max - min + 1)) + min
+      resultado.push(numeroSorteado)
+    }
   }
 
   return resultado
