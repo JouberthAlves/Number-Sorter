@@ -12,3 +12,21 @@ header {
     }
   }
 }
+
+@media (width >= 60em) {
+  header {
+  & div {
+    /* border: 1px solid red; */
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    margin-left: 100px;
+    margin-top: 50px;
+    gap: 11px;
+    & p {
+      font: var(--display-sm);
+      color: white;
+    }
+  }
+}
+}
