@@ -1,7 +1,16 @@
 
 const inputs = document.querySelectorAll('input');
 const initialFontSize = 32;
+
+
+const qunatityNumbers = document.getElementById("quantityNumbers")
+const initialNumber = document.getElementById("initialNumber")
+const finishNumber = document.getElementById("finishNumber")
 const sortBtn = document.getElementById("submit")
+
+
+
+
 
 
 

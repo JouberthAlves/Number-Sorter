@@ -136,6 +136,11 @@ input:focus {
     /* align-items: start; */
   }
 
+  .selectionNumbers {
+    width: 428px;
+    display: flex;
+    justify-content: center;
+  }
 
   .hero {
     grid-area: hero;
@@ -151,6 +156,7 @@ input:focus {
   .sort {
     grid-area: sort;
     width: 100%;
+    /* justify-content: center; */
     & p {
       width: 428px;
     }

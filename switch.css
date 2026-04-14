@@ -96,3 +96,9 @@ p.switch-label {
   background-origin: border-box;
   background-clip: padding-box, border-box;
 }
+
+@media (width >= 60em) {
+  .sortBtn {
+    width: 428px;
+  }
+}

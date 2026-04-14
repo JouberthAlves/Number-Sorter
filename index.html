@@ -4,7 +4,6 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
-    
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Number Sorter</title>
@@ -12,14 +11,14 @@
       href="https://fonts.googleapis.com/css2?family=Roboto+Flex:wght@100..1000&family=Roboto+Mono:wght@100..700&family=Sora:wght@100..800&display=swap"
       rel="stylesheet"
     />
-    
+
     <link rel="stylesheet" href="index.css" />
   </head>
   <body>
     <!-- <img class="background-image" src="assets/bg.svg.svg" alt=""> -->
     <header>
       <div class="logo-wrapper">
-        <img src="assets/logo.svg.svg" alt="">
+        <img src="assets/logo.svg.svg" alt="" />
         <p class="uppercase">NUMBER</p>
       </div>
     </header>
@@ -27,62 +26,93 @@
     <main>
       <section class="hero">
         <p>ONLINE - GRATUITO</p>
-        <h1>SORTEADOR <br> DE NÚMEROS</h1>
+        <h1>
+          SORTEADOR <br />
+          DE NÚMEROS
+        </h1>
       </section>
 
       <section class="sort">
         <h2>QUERO SORTEAR:</h2>
-        <p>Defina o intervalo e a quantidade de números, clique em "Sortear" e veja os resultados na tela. É rápido e fácil!</p>
+        <p>
+          Defina o intervalo e a quantidade de números, clique em "Sortear" e
+          veja os resultados na tela. É rápido e fácil!
+        </p>
 
         <form action="#">
           <div class="selectionNumbers">
             <div class="input-wrapper">
               <label for="quantityNumbers">NÚMEROS</label>
               <div class="gradient">
-                <input id="quantityNumbers" class="adapt" type="text" placeholder="1">
+                <input
+                  id="quantityNumbers"
+                  class="adapt"
+                  type="text"
+                  placeholder="1"
+                />
               </div>
             </div>
             <div class="input-wrapper">
               <label for="initialNumber">DE</label>
               <div class="gradient">
-                <input id="initialNumber" class="adapt" type="text" placeholder="1">
+                <input
+                  id="initialNumber"
+                  class="adapt"
+                  type="text"
+                  placeholder="1"
+                />
               </div>
             </div>
             <div class="input-wrapper">
               <label for="finishNumber">ATÉ</label>
               <div class="gradient">
-                <input id="finishNumber" class="adapt" type="text" placeholder="100">
+                <input
+                  id="finishNumber"
+                  class="adapt"
+                  type="text"
+                  placeholder="100"
+                />
               </div>
             </div>
           </div>
-          <div class="switch-wrapper">
-            <label class="switch">
-              <input type="checkbox" class="checkbox" checked>
-              <!-- <p>Não repetir número</p> -->
-              <span class="slider"></span>
-              <!-- Não repetir número -->
-            </label>
-            <p class="switch-label">Não repetir número</p>
+          <div class="aligner">
+            <div class="switch-wrapper">
+              <label class="switch">
+                <input type="checkbox" class="checkbox" checked />
+                <!-- <p>Não repetir número</p> -->
+                <span class="slider"></span>
+                <!-- Não repetir número -->
+              </label>
+              <p class="switch-label">Não repetir número</p>
+            </div>
           </div>
 
-          <button id="submit" class="sortBtn">SORTEAR <img src="assets/ICON-2.svg" alt=""></button>
+          <button id="submit" class="sortBtn">
+            SORTEAR <img src="assets/ICON-2.svg" alt="" />
+          </button>
         </form>
       </section>
 
       <section class="footer">
         <div class="description">
-          <img src="assets/footer.svg" alt="">
+          <img src="assets/footer.svg" alt="" />
           <div class="text-wrapper">
             <h3>Como funciona o sorteador de números?</h3>
-            <p>O sorteador utiliza um algoritmo de geração aleatória para criar números dentro do intervalo especificado pelo usuário.</p>
+            <p>
+              O sorteador utiliza um algoritmo de geração aleatória para criar
+              números dentro do intervalo especificado pelo usuário.
+            </p>
           </div>
         </div>
 
         <div class="description">
-          <img src="assets/footer.svg" alt="">
+          <img src="assets/footer.svg" alt="" />
           <div class="text-wrapper">
             <h3>Posso escolher o intervalo dos números?</h3>
-            <p>Sim, você pode definir os valores mínimo e máximo para o intervalo dos números sorteados.</p>
+            <p>
+              Sim, você pode definir os valores mínimo e máximo para o intervalo
+              dos números sorteados.
+            </p>
           </div>
         </div>
       </section>
