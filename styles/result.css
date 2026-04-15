@@ -39,3 +39,11 @@
   margin-bottom: 40px;
   margin-left: 10px;
 }
+
+
+@media(width >= 60em) {
+  .results {
+    width: 510px;
+    margin-left: -20px;
+  }
+}
