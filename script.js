@@ -83,6 +83,15 @@ form.addEventListener("submit", (e) => {
 
       numberElement.textContent = num
       resultContainer.appendChild(numberElement)
+
+      if (index === sortNumbers.length - 1) {
+        const totalDelay = startTime * 1000;
+
+        setTimeout(() => {
+          resetBtn.classList.remove("hidden");
+          resetBtn.classList.add("fade-in");
+        }, totalDelay);
+      }
     })
 
 
@@ -145,6 +154,7 @@ inputs.forEach(input => {
     }
   });
 });
+
 resetBtn.addEventListener("click", () => {
   // 1. Alterna a visibilidade
   sort.classList.remove("hidden", "fade-out");
